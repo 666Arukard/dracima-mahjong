@@ -1,3 +1,9 @@
+# 0.1.3 — 28. November 2026
+
+- Foundry 14.371 als verifiziert eingetragen. Daniel Brune bestätigt die Funktion mit D&D 5e 6.1.2.
+- Mindestversion 14 ohne Obergrenze, keine verpflichtende Systemabhängigkeit.
+- Grafiken, Spielinhalte und stabile Manifest-Adresse unverändert.
+
 # 0.1.2 — 13. November 2026
 
 - Foundry VTT 14.370 als verifiziert eingetragen. Daniel Brune bestätigt erfolgreiche Kompatibilitätstests auf Foundry 14.370. Einzelne Testschritte wurden nicht separat protokolliert.

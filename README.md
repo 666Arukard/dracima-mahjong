@@ -1,6 +1,6 @@
 # Dracima Mahjong - Tile Sets
 
-Version 0.1.2 · Daniel Brune und ChatGPT/Codex (KI-Unterstützung)
+Version 0.1.3 · Daniel Brune und ChatGPT/Codex (KI-Unterstützung)
 
 Drei importierbare Kartenstapel mit jeweils 144 Mahjong-Steinen: 108 Zahlensteine,
 28 Ehrensteine und 8 Bonussteine. Die WebP-Grafiken sind KI-generiert.
@@ -20,8 +20,8 @@ Die Steine verwenden Foundrys native Kartenverwaltung. Das Modul enthält
 keine Mahjong-Regeln, keine automatische Spielwand und keine TavernGames-Abhängigkeit.
 Es verändert vorhandene Weltstapel nicht.
 
-Foundry 14.370 ist die aktuelle Zielversion. Mindestversion ist 14; es gibt keine obere Versionsgrenze. Das Archiv und das native Kompendium wurden
-technisch geprüft. Das Manifest führt Foundry 14.370 auf Grundlage der vom Nutzer bestätigten Tests als verifiziert.
+Foundry 14.371 ist die aktuelle Zielversion. Mindestversion ist 14; es gibt keine obere Versionsgrenze. Das Archiv und das native Kompendium wurden
+technisch geprüft. Das Manifest führt Foundry 14.371 auf Grundlage der vom Nutzer bestätigten Tests als verifiziert.
 
 ## Metadaten
 
@@ -39,3 +39,5 @@ Nichtkommerzielle Nutzung; Änderungen und Weitergabe mit Namensnennung Daniel B
 
 Foundry-Referenzen: https://foundryvtt.com/article/module-development/
 und https://foundryvtt.com/api/v14/classes/foundry.documents.Cards.html
+
+Aktuelle Testumgebung: Foundry 14.371 mit D&D 5e 6.1.2. Daniel Brune bestätigt die Funktion am 28. November 2026. Keine verpflichtende Systemabhängigkeit.
